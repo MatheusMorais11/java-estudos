@@ -21,7 +21,7 @@ public class Ex12_ContarAprovados {
 
 
         sc.close();
-    123
+    
     }
 
 }
