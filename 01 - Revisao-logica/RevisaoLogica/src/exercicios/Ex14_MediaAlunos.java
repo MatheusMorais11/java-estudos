@@ -20,7 +20,7 @@ public class Ex14_MediaAlunos {
             }
         }
                 for(int a = 0; a < notas.length; a++){
-                    System.out.println("Aluno " + (a+1));
+                    System.out.println("Aluno " + (a + 1));
                     double soma = 0;
 
                     for(int n = 0; n < notas[0].length; n++){
